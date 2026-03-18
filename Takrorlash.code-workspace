@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../Takrorlash"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "CSS-4"
+	}
+}
